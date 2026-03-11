@@ -13,4 +13,4 @@ class OverviewService:
         self.summarizer = IrregularitiesSummarizer(api_key)
 
     def generate_overview(self, irregularities):
-        return self.summarizer.get_overview(irregularities)
+        return self.summarizer.get_overview(irregularities) 
